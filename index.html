@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahmood Mughal Real Estate | King Realty Inc – Brampton & Mississauga</title>
+  <meta name="description" content="Mahmood Mughal – Real Estate Agent at King Realty Inc serving Brampton and Mississauga. Buy or sell your home with a trusted professional.">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,700;1,400&family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- SITE HEADER BANNER -->
+  <div class="site-header-banner" style="background-image:url('images/header-bg.jpg')">
+    <div class="header-banner-inner">
+      <a href="index.html" class="header-col-logo">
+        <img src="images/header-logo.png" alt="King Realty Inc">
+      </a>
+      <div class="header-col-middle"></div>
+      <a href="about.html" class="header-col-agent">
+        <img src="images/header-agent.png" alt="Mahmood Mughal">
+      </a>
+    </div>
+  </div>
+
+  <!-- NAV BAR -->
+  <header>
+    <div class="container">
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li>
+            <a href="buy.html">Buyers ▾</a>
+            <ul class="dropdown">
+              <li><a href="buy.html">Buy</a></li>
+              <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
+              <li><a href="first-time-buyers.html">First Time Buyers</a></li>
+              <li><a href="rrsp-plan.html">RRSP Home Buyer's Plan</a></li>
+              <li><a href="tax-rebates.html">Land Transfer Tax Rebates</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="sell.html">Sellers ▾</a>
+            <ul class="dropdown">
+              <li><a href="sell.html">Sell</a></li>
+              <li><a href="home-evaluation.html">Evaluate My Home</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="properties.html">Search ▾</a>
+            <ul class="dropdown">
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="just-listed.html">Just Listed</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="about.html">About ▾</a>
+            <ul class="dropdown">
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Book a Consultation</a></li>
+              <li><a href="testimonials.html">Client Love</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SLIDER -->
+  <section class="hero-slider">
+    <div class="slider-track" id="sliderTrack">
+      <div class="slide" style="background-image:url('images/slider_01.jpg')"></div>
+      <div class="slide" style="background-image:url('images/slider_02.jpg')"></div>
+      <div class="slide" style="background-image:url('images/slider_03.jpg')"></div>
+      <div class="slide" style="background-image:url('images/slider_04.jpg')"></div>
+    </div>
+    <div class="slider-overlay"></div>
+    <div class="slider-dots" id="sliderDots">
+      <span class="dot active" onclick="goSlide(0)"></span>
+      <span class="dot" onclick="goSlide(1)"></span>
+      <span class="dot" onclick="goSlide(2)"></span>
+      <span class="dot" onclick="goSlide(3)"></span>
+    </div>
+  </section>
+
+  <!-- LOOKING TO -->
+  <section class="looking-to">
+    <div class="container">
+      <h2 class="script-heading">looking to</h2>
+      <div class="action-btns">
+        <a href="buy.html" class="action-btn">BUY</a>
+        <a href="sell.html" class="action-btn">SELL</a>
+        <a href="contact.html" class="action-btn">INVEST</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LET'S TALK / AGENT BIO -->
+  <section class="agent-bio-section">
+    <div class="container">
+      <div class="bio-grid">
+        <div class="bio-content">
+          <h2 class="script-heading dark">Let's Talk</h2>
+          <hr class="bio-divider">
+          <p>I have a passion for assisting clients with various real estate needs. I am a trusted and well trained professional who strives to provide you with the best solution.</p>
+          <p>Clients are impressed by the dedication and effort I put into making sure that they receive top quality service and amazing results. Explore my website to find detailed listing information, buying guides, selling guides and other features that suit your real estate requirements.</p>
+          <p>Discover why I love real estate and why I am the best choice for you.</p>
+          <a href="contact.html" class="btn-cta">BOOK STRATEGY CALL</a>
+        </div>
+        <div class="bio-photo">
+          <img src="images/web-pic.jpg" alt="Mahmood Mughal">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEARCH PROPERTIES / LISTINGS -->
+  <section class="listings-section">
+    <div class="container">
+      <h2 class="script-heading dark" style="text-align:center; margin-bottom:40px;">search properties</h2>
+      <div class="listings-grid">
+
+        <!-- Listing 1 -->
+        <div class="listing-card">
+          <div class="listing-img">
+            <span class="listing-badge badge-active">Active</span>
+            <img src="images/listing-shadywood.jpg" alt="24 Shadywood Rd">
+          </div>
+          <div class="listing-body">
+            <div class="listing-price">$1,499,999</div>
+            <div class="listing-address">24 Shadywood Rd</div>
+            <div class="listing-area">Heart Lake West · Brampton, ON</div>
+            <div class="listing-specs">
+              <span>4+3 Bed</span>
+              <span>4 Bath</span>
+              <span>2,500–3,000 sq ft</span>
+            </div>
+            <div class="listing-mls">MLS# W7335954</div>
+          </div>
+        </div>
+
+        <!-- Listing 2 -->
+        <div class="listing-card">
+          <div class="listing-img no-img">
+            <span class="listing-badge badge-active">Active</span>
+            <span class="img-placeholder">&#127963;</span>
+          </div>
+          <div class="listing-body">
+            <div class="listing-price">$599,000</div>
+            <div class="listing-address">1-760 Neighbourhood Circ</div>
+            <div class="listing-area">Cooksville · Mississauga, ON</div>
+            <div class="listing-specs">
+              <span>3+1 Bed</span>
+              <span>3 Bath</span>
+              <span>1,400–1,599 sq ft</span>
+            </div>
+            <div class="listing-mls">MLS# W9284839</div>
+          </div>
+        </div>
+
+        <!-- Listing 3 -->
+        <div class="listing-card">
+          <div class="listing-img">
+            <span class="listing-badge badge-sold">Sold</span>
+            <img src="images/listing-elm.jpg" alt="802-1 Elm Dr W">
+          </div>
+          <div class="listing-body">
+            <div class="listing-price">$645,000</div>
+            <div class="listing-address">802-1 Elm Dr W</div>
+            <div class="listing-area">City Centre · Mississauga, ON</div>
+            <div class="listing-specs">
+              <span>2 Bed</span>
+              <span>2 Bath</span>
+              <span>800–899 sq ft</span>
+            </div>
+            <div class="listing-mls">MLS# W8086132</div>
+          </div>
+        </div>
+
+      </div>
+      <div style="text-align:center; margin-top:36px;">
+        <a href="properties.html" class="btn-cta">View All Properties</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIND YOUR DREAM HOME -->
+  <section class="dream-home-section">
+    <div class="dream-home-grid">
+      <div class="dream-home-img" style="background-image:url('images/slider_02.jpg')">
+        <div class="dream-overlay">
+          <h2 class="script-heading light">Find your dream home</h2>
+          <a href="properties.html" class="btn-cta-light">Search Listings</a>
+        </div>
+      </div>
+      <div class="dream-home-img" style="background-image:url('images/slider_03.jpg')">
+        <div class="dream-overlay">
+          <h2 class="script-heading light">Sell your home</h2>
+          <a href="sell.html" class="btn-cta-light">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATORS -->
+  <section class="calculators-section">
+    <div class="container">
+      <h2 class="script-heading dark" style="text-align:center; margin-bottom:40px;">Calculators</h2>
+      <div class="calc-btns-grid">
+        <a href="mortgage-calculator.html" class="calc-btn"><span class="calc-btn-icon">&#128185;</span>Mortgage Calculator</a>
+        <a href="mortgage-calculator.html#cmhc" class="calc-btn"><span class="calc-btn-icon">&#128274;</span>CMHC Insurance</a>
+        <a href="tax-rebates.html" class="calc-btn"><span class="calc-btn-icon">&#128203;</span>Land Transfer Tax</a>
+        <a href="mortgage-calculator.html#affordability" class="calc-btn"><span class="calc-btn-icon">&#127968;</span>Affordability</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-home-section">
+    <div class="container">
+      <div class="contact-home-grid">
+        <div class="contact-home-form">
+          <h2 class="script-heading dark">Contact me</h2>
+          <form class="w4r-form" onsubmit="return false;">
+            <div class="form-row">
+              <div class="form-controls">
+                <label>First Name <span class="req">*</span></label>
+                <input type="text" placeholder="First Name" required>
+              </div>
+              <div class="form-controls">
+                <label>Last Name <span class="req">*</span></label>
+                <input type="text" placeholder="Last Name" required>
+              </div>
+            </div>
+            <div class="form-controls">
+              <label>Email <span class="req">*</span></label>
+              <input type="email" placeholder="Email" required>
+            </div>
+            <div class="form-controls">
+              <label>Phone</label>
+              <input type="tel" placeholder="Phone">
+            </div>
+            <div class="form-controls">
+              <label>Message</label>
+              <textarea placeholder="Message"></textarea>
+            </div>
+            <button type="submit" class="btn-cta">Send</button>
+          </form>
+        </div>
+        <div class="contact-home-img">
+          <img src="images/contact-img.png" alt="Contact Mahmood">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <img src="images/favicon.png" alt="King Realty" class="footer-fav-big">
+        <div class="footer-right">
+          <img src="images/agent-photo.png" alt="Mahmood Mughal" class="footer-agent-pic">
+          <div class="footer-agent-info">
+            <h3>Mahmood Mughal</h3>
+            <span>Real Estate Agent · King Realty Inc</span>
+            <p><span class="footer-icon">✆</span> (416) 272-2626</p>
+            <p><span class="footer-icon">☏</span> (905) 793-5464</p>
+            <p><span class="footer-icon">✉</span> <a href="mailto:mughal@mahmoodrealestate.ca">mughal@mahmoodrealestate.ca</a></p>
+            <p>59 First Gulf Blvd #2, Brampton, ON L6W 4P9</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024 Mahmood Mughal Real Estate · King Realty Inc · All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

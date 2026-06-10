@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Land Transfer Tax Rebates | Mahmood Mughal Real Estate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Lato:wght@400;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  </head>
+<body>
+      <!-- SITE HEADER BANNER -->
+  <div class="site-header-banner" style="background-image:url('images/header-bg.jpg')">
+    <div class="header-banner-inner">
+      <a href="index.html" class="header-col-logo">
+        <img src="images/header-logo.png" alt="King Realty Inc">
+      </a>
+      <div class="header-col-middle"></div>
+      <a href="about.html" class="header-col-agent">
+        <img src="images/header-agent.png" alt="Mahmood Mughal">
+      </a>
+    </div>
+  </div>
+
+  <!-- NAV BAR -->
+  <header>
+    <div class="container">
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <nav><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="buy.html" class="active">Buyers ▾</a><ul class="dropdown"><li><a href="buy.html">Buy</a></li><li><a href="mortgage-calculator.html">Mortgage Calculator</a></li><li><a href="first-time-buyers.html">First Time Buyers</a></li><li><a href="rrsp-plan.html">RRSP Home Buyer's Plan</a></li><li><a href="tax-rebates.html">Land Transfer Tax Rebates</a></li></ul></li>
+        <li><a href="sell.html">Sellers ▾</a><ul class="dropdown"><li><a href="sell.html">Sell</a></li><li><a href="home-evaluation.html">Evaluate My Home</a></li></ul></li>
+        <li><a href="properties.html">Search ▾</a><ul class="dropdown"><li><a href="properties.html">Properties</a></li><li><a href="just-listed.html">Just Listed</a></li></ul></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About ▾</a><ul class="dropdown"><li><a href="about.html">About</a></li><li><a href="contact.html">Book a Consultation</a></li><li><a href="testimonials.html">Client Love</a></li><li><a href="blog.html">Blog</a></li></ul></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <h1>Land Transfer Tax Rebates</h1>
+    <p>Find out what first-time buyers can get back on provincial and Toronto land transfer taxes</p>
+    <span class="gold-bar"></span>
+  </div>
+
+  <section class="content-section">
+    <div class="container" style="max-width:860px;">
+
+      <p style="font-size:1.1rem; line-height:1.85; margin-bottom:32px;">First-time buyers of new and re-sale homes are eligible for rebates on provincial and Toronto land transfer taxes. The maximum that first-time home buyers can receive for <strong>provincial land transfer tax (LTT)</strong> is <strong>$2,000</strong> and for the <strong>Toronto LTT</strong> it&rsquo;s <strong>$3,725</strong>.</p>
+
+      <div class="info-grid" style="margin-bottom:36px;">
+        <div class="info-card">
+          <h3>Provincial Land Transfer Tax</h3>
+          <p>The provincial LTT is payable anywhere in Ontario, including Toronto. The maximum that a first-time buyer can receive for the provincial LTT is <strong>$2,000</strong>.</p>
+          <p style="margin-bottom:0;">For re-sale homes, the provincial rebate only applies to first-time buyers who entered into Agreements of Purchase and Sale after <strong>December 13, 2007</strong>.</p>
+        </div>
+        <div class="info-card">
+          <h3>Toronto Land Transfer Tax</h3>
+          <p>Toronto LTT is payable only for properties in the City of Toronto. The maximum a first-time home buyer can receive is <strong>$3,725</strong>.</p>
+          <p style="margin-bottom:0;">The Toronto LTT rebates are <strong>in addition to</strong> any provincial LTT rebate the buyer qualifies for.</p>
+        </div>
+      </div>
+
+      <div class="info-card" style="margin-bottom:40px; border-top-color:var(--gold);">
+        <h3 style="font-size:1.1rem; margin-bottom:12px;">Who Qualifies as a First-Time Buyer?</h3>
+        <p>The buyer is considered to be a first-time buyer for the provincial and Toronto LTT if they are <strong>at least 18 years of age</strong> and must not have previously owned a home anywhere in the world at any time.</p>
+        <p style="margin-bottom:0;">If a spouse is involved, the spouse cannot have owned a home or had any ownership interest in a home while he/she was the purchaser&rsquo;s spouse.</p>
+      </div>
+
+      <div class="calc-box" id="ltt">
+        <h2>Land Transfer Tax Calculator</h2>
+        <div class="calc-field">
+          <label for="ltt-price">Purchase Price ($)</label>
+          <input type="number" id="ltt-price" placeholder="e.g. 750000" min="0">
+        </div>
+        <div class="calc-field">
+          <div class="checkbox-row">
+            <input type="checkbox" id="ltt-firsttime">
+            <label for="ltt-firsttime" style="font-weight:400; cursor:pointer;">I am a first-time home buyer (Ontario rebate applies)</label>
+          </div>
+        </div>
+        <button class="btn-cta" onclick="calcLTT()" style="margin-top:8px;">Calculate Tax</button>
+        <div id="ltt-result"></div>
+      </div>
+
+      <div class="highlight-box">
+        <h2>Questions About Closing Costs?</h2>
+        <p>Mahmood can walk you through every cost associated with your purchase so there are no surprises on closing day.</p>
+        <a href="contact.html" class="btn-cta-gold">Talk to Mahmood</a>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <img src="images/favicon.png" alt="King Realty" class="footer-fav-big">
+        <div class="footer-right">
+          <img src="images/agent-photo.png" alt="Mahmood Mughal" class="footer-agent-pic">
+          <div class="footer-agent-info">
+            <h3>Mahmood Mughal</h3>
+            <span>Real Estate Agent &middot; King Realty Inc</span>
+            <p><span class="footer-icon">✆</span> (416) 272-2626</p>
+            <p><span class="footer-icon">☏</span> (905) 793-5464</p>
+            <p><span class="footer-icon">✉</span> <a href="mailto:mughal@mahmoodrealestate.ca">mughal@mahmoodrealestate.ca</a></p>
+            <p>59 First Gulf Blvd #2, Brampton, ON L6W 4P9</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024 Mahmood Mughal Real Estate &middot; King Realty Inc &middot; All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

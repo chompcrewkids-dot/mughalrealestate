@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mortgage Calculator | Mahmood Mughal Real Estate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Lato:wght@400;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  </head>
+<body>
+
+    </div>
+
+    <!-- SITE HEADER BANNER -->
+  <div class="site-header-banner" style="background-image:url('images/header-bg.jpg')">
+    <div class="header-banner-inner">
+      <a href="index.html" class="header-col-logo">
+        <img src="images/header-logo.png" alt="King Realty Inc">
+      </a>
+      <div class="header-col-middle"></div>
+      <a href="about.html" class="header-col-agent">
+        <img src="images/header-agent.png" alt="Mahmood Mughal">
+      </a>
+    </div>
+  </div>
+
+  <!-- NAV BAR -->
+  <header>
+    <div class="container">
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <nav><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="buy.html" class="active">Buyers ▾</a><ul class="dropdown"><li><a href="buy.html">Buy</a></li><li><a href="mortgage-calculator.html">Mortgage Calculator</a></li><li><a href="first-time-buyers.html">First Time Buyers</a></li><li><a href="rrsp-plan.html">RRSP Home Buyer's Plan</a></li><li><a href="tax-rebates.html">Land Transfer Tax Rebates</a></li></ul></li>
+        <li><a href="sell.html">Sellers ▾</a><ul class="dropdown"><li><a href="sell.html">Sell</a></li><li><a href="home-evaluation.html">Evaluate My Home</a></li></ul></li>
+        <li><a href="properties.html">Search ▾</a><ul class="dropdown"><li><a href="properties.html">Properties</a></li><li><a href="just-listed.html">Just Listed</a></li></ul></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About ▾</a><ul class="dropdown"><li><a href="about.html">About</a></li><li><a href="contact.html">Book a Consultation</a></li><li><a href="testimonials.html">Client Love</a></li><li><a href="blog.html">Blog</a></li></ul></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <h1>Mortgage Calculators</h1>
+    <p>Free tools to help you plan your home purchase with confidence</p>
+    <span class="gold-bar"></span>
+  </div>
+
+  <section class="content-section">
+    <div class="container" style="max-width:760px;">
+
+      <!-- Mortgage Calculator -->
+      <div class="calc-box" id="mortgage">
+        <h2>&#128185; Mortgage Payment Calculator</h2>
+        <div class="calc-row">
+          <div class="calc-field">
+            <label>Home Price ($)</label>
+            <input type="number" id="mc-price" placeholder="e.g. 750000" min="0">
+          </div>
+          <div class="calc-field">
+            <label>Down Payment ($)</label>
+            <input type="number" id="mc-down" placeholder="e.g. 150000" min="0">
+          </div>
+          <div class="calc-field">
+            <label>Annual Interest Rate (%)</label>
+            <input type="number" id="mc-rate" placeholder="e.g. 5.5" step="0.01" min="0">
+          </div>
+          <div class="calc-field">
+            <label>Amortization Period (years)</label>
+            <select id="mc-years">
+              <option value="10">10 years</option>
+              <option value="15">15 years</option>
+              <option value="20">20 years</option>
+              <option value="25" selected>25 years</option>
+              <option value="30">30 years</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn-cta" onclick="calcMortgage()">Calculate Payment</button>
+        <div id="mc-result"></div>
+      </div>
+
+      <!-- Land Transfer Tax Calculator -->
+      <div class="calc-box" id="ltt">
+        <h2>&#128203; Land Transfer Tax Calculator (Ontario)</h2>
+        <div class="calc-row">
+          <div class="calc-field">
+            <label>Purchase Price ($)</label>
+            <input type="number" id="ltt-price" placeholder="e.g. 750000" min="0">
+          </div>
+          <div class="calc-field">
+            <label>Buyer Status</label>
+            <div class="checkbox-row" style="margin-top:30px;">
+              <input type="checkbox" id="ltt-firsttime" style="width:auto;">
+              <label for="ltt-firsttime" style="display:inline; font-weight:400;">First-time home buyer (Ontario rebate)</label>
+            </div>
+          </div>
+        </div>
+        <button class="btn-cta" onclick="calcLTT()">Calculate Tax</button>
+        <div id="ltt-result"></div>
+        <p style="font-size:0.78rem; color:var(--mid-gray); margin-top:12px;">Note: Toronto buyers are subject to an additional municipal land transfer tax. This calculator covers Ontario provincial LTT only.</p>
+      </div>
+
+      <!-- Affordability -->
+      <div class="calc-box" id="affordability">
+        <h2>&#127968; Mortgage Affordability Calculator</h2>
+        <p style="color:var(--mid-gray); margin-bottom:16px; font-size:0.9rem;">As a general rule, your total housing costs (mortgage, taxes, heat) should not exceed 32% of your gross monthly income (GDS ratio).</p>
+        <div class="calc-row">
+          <div class="calc-field">
+            <label>Annual Gross Income ($)</label>
+            <input type="number" id="aff-income" placeholder="e.g. 120000" min="0">
+          </div>
+          <div class="calc-field">
+            <label>Monthly Debt Payments ($)</label>
+            <input type="number" id="aff-debt" placeholder="e.g. 500" min="0">
+          </div>
+          <div class="calc-field">
+            <label>Down Payment Available ($)</label>
+            <input type="number" id="aff-down" placeholder="e.g. 150000" min="0">
+          </div>
+          <div class="calc-field">
+            <label>Interest Rate (%)</label>
+            <input type="number" id="aff-rate" placeholder="e.g. 5.5" step="0.01" min="0">
+          </div>
+        </div>
+        <button class="btn-cta" onclick="calcAffordability()">Calculate Affordability</button>
+        <div id="aff-result"></div>
+      </div>
+
+      <div style="background:var(--light-gray); border-radius:8px; padding:20px; text-align:center;">
+        <p style="margin-bottom:12px; font-size:0.9rem;">These calculators are for estimation purposes only. For a personalized assessment, contact Mahmood.</p>
+        <a href="contact.html" class="btn-cta">Get Expert Advice</a>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <img src="images/favicon.png" alt="King Realty" class="footer-fav-big">
+        <div class="footer-right">
+          <img src="images/agent-photo.png" alt="Mahmood Mughal" class="footer-agent-pic">
+          <div class="footer-agent-info">
+            <h3>Mahmood Mughal</h3>
+            <span>Real Estate Agent &middot; King Realty Inc</span>
+            <p><span class="footer-icon">✆</span> (416) 272-2626</p>
+            <p><span class="footer-icon">☏</span> (905) 793-5464</p>
+            <p><span class="footer-icon">✉</span> <a href="mailto:mughal@mahmoodrealestate.ca">mughal@mahmoodrealestate.ca</a></p>
+            <p>59 First Gulf Blvd #2, Brampton, ON L6W 4P9</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024 Mahmood Mughal Real Estate &middot; King Realty Inc &middot; All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script>
+    function calcAffordability() {
+      const income = parseFloat(document.getElementById('aff-income').value) || 0;
+      const debt   = parseFloat(document.getElementById('aff-debt').value) || 0;
+      const down   = parseFloat(document.getElementById('aff-down').value) || 0;
+      const rate   = parseFloat(document.getElementById('aff-rate').value) || 5;
+      const monthlyIncome = income / 12;
+      const maxHousing = monthlyIncome * 0.32;
+      const maxTotal   = monthlyIncome * 0.44 - debt;
+      const maxPayment = Math.min(maxHousing, maxTotal);
+      const monthlyRate = rate / 100 / 12;
+      const n = 25 * 12;
+      const maxLoan = maxPayment * ((Math.pow(1+monthlyRate,n)-1) / (monthlyRate * Math.pow(1+monthlyRate,n)));
+      const maxPrice = maxLoan + down;
+      const result = document.getElementById('aff-result');
+      result.innerHTML = `<div class="calc-result-box">
+        <p><strong>Max Monthly Payment:</strong> $${maxPayment.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,',')}</p>
+        <p><strong>Max Loan Amount:</strong> $${maxLoan.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,',')}</p>
+        <p><strong>Estimated Max Home Price:</strong> <span class="big-num">$${maxPrice.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g,',')}</span></p>
+        <p style="font-size:0.8rem;color:var(--mid-gray);margin-top:8px;">Based on 25-year amortization. Actual qualification depends on lender criteria.</p>
+      </div>`;
+    }
+  </script>
+</body>
+</html>

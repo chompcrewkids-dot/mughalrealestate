@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Love | Mahmood Mughal Real Estate</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Lato:wght@400;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- SITE HEADER BANNER -->
+  <div class="site-header-banner" style="background-image:url('images/header-bg.jpg')">
+    <div class="header-banner-inner">
+      <a href="index.html" class="header-col-logo"><img src="images/header-logo.png" alt="King Realty Inc"></a>
+      <div class="header-col-middle"></div>
+      <a href="about.html" class="header-col-agent"><img src="images/header-agent.png" alt="Mahmood Mughal"></a>
+    </div>
+  </div>
+
+  <!-- NAV BAR -->
+  <header>
+    <div class="container">
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <nav><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="buy.html">Buyers ▾</a><ul class="dropdown"><li><a href="buy.html">Buy</a></li><li><a href="mortgage-calculator.html">Mortgage Calculator</a></li><li><a href="first-time-buyers.html">First Time Buyers</a></li><li><a href="rrsp-plan.html">RRSP Home Buyer's Plan</a></li><li><a href="tax-rebates.html">Land Transfer Tax Rebates</a></li></ul></li>
+        <li><a href="sell.html">Sellers ▾</a><ul class="dropdown"><li><a href="sell.html">Sell</a></li><li><a href="home-evaluation.html">Evaluate My Home</a></li></ul></li>
+        <li><a href="properties.html">Search ▾</a><ul class="dropdown"><li><a href="properties.html">Properties</a></li><li><a href="just-listed.html">Just Listed</a></li></ul></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html" class="active">About ▾</a><ul class="dropdown"><li><a href="about.html">About</a></li><li><a href="contact.html">Book a Consultation</a></li><li><a href="testimonials.html">Client Love</a></li><li><a href="blog.html">Blog</a></li></ul></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <h1>Client Love</h1>
+    <p>Real stories from real clients across Brampton &amp; Mississauga</p>
+    <span class="gold-bar"></span>
+  </div>
+
+  <!-- REVIEWS DISPLAY -->
+  <section class="content-section" style="background:var(--light-gray); padding:80px 0;">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Testimonials</span>
+        <h2>What Clients Are Saying</h2>
+        <p>Every review below was submitted by a real client. Share your own experience using the form below.</p>
+      </div>
+      <div class="testimonials-grid" id="reviewsGrid"></div>
+      <div class="no-reviews-state" id="noReviews" style="display:none;">
+        <p style="font-size:2rem; margin-bottom:12px; color:var(--gold);">&#9733;</p>
+        <p style="font-weight:700; color:var(--primary); font-size:1.15rem; margin-bottom:8px;">Be the first to leave a review!</p>
+        <p>Share your experience working with Mahmood using the form below.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBMIT FORM -->
+  <section class="content-section" style="padding:80px 0;">
+    <div class="container" style="max-width:720px;">
+      <div class="review-form-section">
+        <h2>Share Your Experience</h2>
+        <p>Bought or sold with Mahmood? Your review helps others make confident decisions.</p>
+
+        <div class="form-controls">
+          <label>Your Rating <span class="req">*</span></label>
+          <div class="star-picker" id="starPicker">
+            <span data-val="1">&#9733;</span>
+            <span data-val="2">&#9733;</span>
+            <span data-val="3">&#9733;</span>
+            <span data-val="4">&#9733;</span>
+            <span data-val="5">&#9733;</span>
+          </div>
+          <input type="hidden" id="ratingVal" value="0">
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+          <div class="form-controls">
+            <label for="rName">Your Name <span class="req">*</span></label>
+            <input type="text" id="rName" placeholder="e.g. Ahmed K.">
+          </div>
+          <div class="form-controls">
+            <label for="rRole">Transaction Type</label>
+            <select id="rRole">
+              <option value="">Select...</option>
+              <option>Home Purchase — Brampton</option>
+              <option>Home Purchase — Mississauga</option>
+              <option>Home Sale — Brampton</option>
+              <option>Home Sale — Mississauga</option>
+              <option>First-Time Buyer</option>
+              <option>Condo Purchase</option>
+              <option>Investment Property</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-controls">
+          <label for="rMsg">Your Review <span class="req">*</span></label>
+          <textarea id="rMsg" placeholder="Tell us about your experience working with Mahmood..."></textarea>
+        </div>
+
+        <button class="btn-cta-gold" id="submitBtn" onclick="submitReview()" style="width:100%;justify-content:center;">Submit Review</button>
+        <div class="form-success-msg" id="successMsg">&#10003;&nbsp; Thank you! Your review has been posted above.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <img src="images/favicon.png" alt="King Realty" class="footer-fav-big">
+        <div class="footer-right">
+          <img src="images/agent-photo.png" alt="Mahmood Mughal" class="footer-agent-pic">
+          <div class="footer-agent-info">
+            <h3>Mahmood Mughal</h3>
+            <span>Real Estate Agent &middot; King Realty Inc</span>
+            <p><span class="footer-icon">✆</span> (416) 272-2626</p>
+            <p><span class="footer-icon">☏</span> (905) 793-5464</p>
+            <p><span class="footer-icon">✉</span> <a href="mailto:mughal@mahmoodrealestate.ca">mughal@mahmoodrealestate.ca</a></p>
+            <p>59 First Gulf Blvd #2, Brampton, ON L6W 4P9</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024 Mahmood Mughal Real Estate &middot; King Realty Inc &middot; All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    const STORAGE_KEY = 'mahmood_reviews';
+
+    function loadReviews() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; }
+      catch(e) { return []; }
+    }
+    function saveReviews(arr) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(arr));
+    }
+    function stars(n) {
+      return '<span style="color:var(--gold)">'+('★'.repeat(n))+'</span>'+'<span style="color:rgba(255,255,255,0.2)">'+('★'.repeat(5-n))+'</span>';
+    }
+    function initials(name) {
+      return name.trim().split(/\s+/).map(w=>w[0]||'').join('').toUpperCase().slice(0,2)||'?';
+    }
+
+    function renderReviews() {
+      const reviews = loadReviews();
+      const grid  = document.getElementById('reviewsGrid');
+      const empty = document.getElementById('noReviews');
+      grid.innerHTML = '';
+      if (!reviews.length) { empty.style.display = 'block'; return; }
+      empty.style.display = 'none';
+      [...reviews].reverse().forEach(r => {
+        const el = document.createElement('div');
+        el.className = 'testimonial-card';
+        el.innerHTML =
+          '<div class="stars">'+stars(r.rating)+'</div>'+
+          '<p class="testimonial-text">&#8220;'+r.message+'&#8221;</p>'+
+          '<div class="testimonial-footer">'+
+            '<div class="testimonial-avatar">'+initials(r.name)+'</div>'+
+            '<div>'+
+              '<div class="testimonial-author">'+r.name+'</div>'+
+              (r.role ? '<div class="testimonial-detail">'+r.role+'</div>' : '')+
+            '</div>'+
+          '</div>';
+        grid.appendChild(el);
+      });
+    }
+
+    // Star picker interaction
+    const starEls = document.querySelectorAll('#starPicker span');
+    function lightStars(n) { starEls.forEach(s => s.classList.toggle('lit', +s.dataset.val <= n)); }
+    starEls.forEach(s => {
+      s.addEventListener('mouseover', () => lightStars(+s.dataset.val));
+      s.addEventListener('click', () => {
+        document.getElementById('ratingVal').value = s.dataset.val;
+        lightStars(+s.dataset.val);
+      });
+    });
+    document.getElementById('starPicker').addEventListener('mouseleave', () => {
+      lightStars(+document.getElementById('ratingVal').value);
+    });
+
+    function submitReview() {
+      const name   = document.getElementById('rName').value.trim();
+      const msg    = document.getElementById('rMsg').value.trim();
+      const rating = +document.getElementById('ratingVal').value;
+      const role   = document.getElementById('rRole').value;
+      if (!name)   { alert('Please enter your name.'); return; }
+      if (!msg)    { alert('Please write your review.'); return; }
+      if (!rating) { alert('Please select a star rating.'); return; }
+
+      const reviews = loadReviews();
+      reviews.push({ name, message: msg, rating, role, date: new Date().toISOString() });
+      saveReviews(reviews);
+      renderReviews();
+
+      document.getElementById('rName').value = '';
+      document.getElementById('rMsg').value  = '';
+      document.getElementById('rRole').value = '';
+      document.getElementById('ratingVal').value = '0';
+      lightStars(0);
+
+      const ok = document.getElementById('successMsg');
+      ok.style.display = 'block';
+      setTimeout(() => ok.style.display = 'none', 5000);
+    }
+
+    renderReviews();
+  </script>
+</body>
+</html>
